@@ -1,0 +1,18 @@
+# Runtime logs
+log/**
+!log/.gitkeep
+
+# Process runtime state
+proc/**/*.pid
+proc/**/*.state
+proc/**/*.health
+proc/**/*.lock
+proc/**/*.tmp
+proc/**/*.ts
+!proc/.gitkeep
+!proc/**/*.example
+
+# Temporary cache artifacts
+cache/**
+!cache/.gitkeep
+!cache/**/*.example
